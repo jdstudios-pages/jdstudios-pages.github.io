@@ -1,0 +1,127 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>JD Studios | Juned, Independent Graphic Designer</title><style>
+.jd-gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.jd-gallery button{all:unset;cursor:pointer;display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;transition:.25s}
+.jd-gallery button:hover,.jd-gallery button:focus-visible{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 12px 35px #6d28d926}
+.jd-gallery .cap{display:block;padding:10px 12px 12px;text-align:left}.jd-gallery .cap b{display:block;font-size:13px;color:#0a0a0a}.jd-gallery .cap small{font-size:11px;color:#666}
+.jd-gallery img{display:block;width:100%;height:auto}
+@media(max-width:900px){.jd-gallery{grid-template-columns:repeat(2,1fr);gap:14px}}
+.jd-dialog{border:1px solid #0a0a0a;background:#fff;padding:0;max-width:min(92vw,640px);max-height:92vh;border-radius:6px;color:#0a0a0a}
+.jd-dialog::backdrop{background:#000000cc}
+.jd-dialog img{display:block;max-width:100%;max-height:80vh;margin:0 auto;object-fit:contain}
+.jd-bar{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;gap:10px}
+.jd-bar button{background:#0a0a0a;color:#fff;border:0;border-radius:3px;padding:9px 16px;font-weight:700;font-size:13px;cursor:pointer}
+.hero{min-height:min(100vh,820px) !important}</style></head><body>
+<style>
+:root{--bg:#ffffff;--panel:#f5f5f5;--gold:#6d28d9;--gold2:#8b5cf6;--muted:#555;--line:#e3e3e3}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:#f7f4ed;font-family:Arial,Helvetica,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+header{position:fixed;top:0;left:0;right:0;z-index:10;background:#080808dc;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:2px;color:var(--gold);font-size:20px}
+nav .links{display:flex;gap:30px;color:#ddd;font-size:13px}nav .links a:hover{color:var(--gold)}
+.btn{display:inline-block;padding:13px 21px;border:1px solid var(--gold);border-radius:3px;color:#080808;background:linear-gradient(120deg,var(--gold2),var(--gold));font-weight:700;font-size:13px;transition:.25s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 10px 35px #d8b56d30}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;padding:130px 0 70px;background:radial-gradient(ellipse at 75% 45%,#6e54201c,transparent 45%),linear-gradient(140deg,#090909,#0e0c08 60%,#090909)}
+.hero:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#ffffff08 1px,transparent 1px),linear-gradient(90deg,#ffffff08 1px,transparent 1px);background-size:72px 72px;mask-image:linear-gradient(to bottom,black,transparent)}
+.hero-inner{position:relative;z-index:1;max-width:850px}.eyebrow{color:var(--gold);letter-spacing:4px;text-transform:uppercase;font-size:11px;font-weight:700}
+h1{font-size:clamp(58px,11vw,132px);line-height:.88;letter-spacing:-7px;margin:25px 0 20px;font-weight:900}
+h1 span{display:block;color:transparent;-webkit-text-stroke:1px var(--gold);text-shadow:0 0 35px #d8b56d18}
+.lead{font-size:clamp(17px,2vw,22px);line-height:1.6;color:#c5c1b8;max-width:600px}.hero-actions{display:flex;gap:14px;align-items:center;margin-top:32px;flex-wrap:wrap}
+.ghost{border:1px solid #ffffff3a;padding:13px 21px;border-radius:3px;font-size:13px}.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.hero-note{position:absolute;right:5%;bottom:12%;writing-mode:vertical-rl;color:#76684d;letter-spacing:5px;font-size:10px}
+section{padding:105px 0;border-top:1px solid #ffffff12}.section-top{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:42px}
+.kicker{font-size:11px;letter-spacing:3px;color:var(--gold);text-transform:uppercase}.section-title{font-size:clamp(38px,6vw,68px);letter-spacing:-3px;margin:12px 0 0}.section-desc{max-width:420px;color:var(--muted);line-height:1.7;font-size:15px}
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}.about-copy{font-size:clamp(20px,3vw,30px);line-height:1.45;color:#e7e2d8}.about-copy strong{color:var(--gold);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.stat{border:1px solid var(--line);padding:25px;background:linear-gradient(145deg,#15130f,#0d0d0d)}.stat b{display:block;color:var(--gold);font-size:24px;margin-bottom:8px}.stat span{font-size:12px;color:var(--muted)}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.service{padding:24px 20px;min-height:145px;border:1px solid var(--line);background:#0e0e0e;transition:.25s}.service:hover{border-color:var(--gold);transform:translateY(-4px)}.service i{font-style:normal;color:var(--gold);font-size:12px}.service h3{font-size:17px;margin:28px 0 0}
+.projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{min-height:260px;border:1px solid #34302a;background:linear-gradient(135deg,#17140e,#0b0b0b);padding:26px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+.project:after{content:"";position:absolute;width:240px;height:240px;border:1px solid #d8b56d25;border-radius:50%;right:-70px;top:-90px;box-shadow:0 0 0 28px #d8b56d08,0 0 0 58px #d8b56d05}
+.project small{color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:10px}.project h3{font-size:clamp(25px,4vw,40px);margin:0;letter-spacing:-1px}.project p{color:#999;font-size:13px;margin:10px 0 0;max-width:360px}.project .number{color:#76684d;font-size:12px}
+.contact-box{border:1px solid var(--gold);padding:clamp(28px,6vw,65px);background:radial-gradient(ellipse at 90% 10%,#d8b56d18,transparent 50%),#10100e}
+.contact-box h2{font-size:clamp(40px,7vw,78px);line-height:.98;letter-spacing:-4px;margin:16px 0 22px}.contact-box p{color:#b9b4aa;line-height:1.7;max-width:550px}
+footer{padding:28px 0;color:#777;font-size:12px;border-top:1px solid #ffffff12}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.gold{color:var(--gold)}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+.intro{position:fixed;inset:0;background:#050505;z-index:99;display:grid;place-items:center;animation:introOut .8s 3.8s forwards;pointer-events:none}
+.intro .orb{width:10px;height:10px;border-radius:50%;background:#fff;box-shadow:0 0 25px 10px #d8b56d66;animation:orb 1s forwards}
+.intro-title{position:absolute;text-align:center;opacity:0;animation:titleIn 1.2s 1s forwards}
+.intro-title strong{display:block;font-size:clamp(48px,12vw,120px);letter-spacing:-5px;background:linear-gradient(#fff,#9c9c9c);color:transparent;background-clip:text}
+.intro-title span{color:var(--gold);letter-spacing:6px;font-size:11px;text-transform:uppercase}
+@keyframes orb{0%{transform:scale(.2);opacity:0}40%{transform:scale(1);opacity:1}100%{transform:scale(70);opacity:0}}
+@keyframes titleIn{to{opacity:1;transform:scale(1)}}.intro-title{transform:scale(.8)}
+@keyframes introOut{to{opacity:0;visibility:hidden}}
+@media(max-width:760px){nav{height:65px}.links{gap:12px!important;font-size:11px!important}.nav-contact{display:none}.hero{min-height:90vh}h1{letter-spacing:-4px}.about-grid{grid-template-columns:1fr;gap:30px}.services{grid-template-columns:repeat(2,1fr)}.projects{grid-template-columns:1fr}.section-top{display:block}.section-desc{margin-top:18px}.hero-note{display:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.intro{display:none}.reveal{opacity:1;transform:none;transition:none}}
+</style>
+<style>
+/* white + black theme */
+body{background:#fff;color:#0a0a0a}
+header{background:#ffffffe6;border-bottom:1px solid #00000014}
+nav .links{color:#222}
+.brand{color:#0a0a0a}
+.btn{color:#fff;background:#0a0a0a;border-color:#0a0a0a}
+.btn:hover{background:var(--gold);border-color:var(--gold);box-shadow:0 10px 30px #6d28d930}
+.hero{background:radial-gradient(ellipse at 75% 45%,#6d28d912,transparent 45%),linear-gradient(140deg,#fff,#f6f6f6 60%,#fff)}
+.hero:before{background-image:linear-gradient(#00000009 1px,transparent 1px),linear-gradient(90deg,#00000009 1px,transparent 1px)}
+h1{color:#0a0a0a}
+h1 span{-webkit-text-stroke:1.5px #0a0a0a;text-shadow:none}
+.lead{color:#444}
+.ghost{border-color:#0a0a0a;color:#0a0a0a}.ghost:hover{border-color:var(--gold);color:var(--gold)}
+.hero-note{color:#888}
+section{border-top:1px solid #00000014}
+.about-copy{color:#222}.about-copy strong{color:var(--gold)}
+.stat{background:#f6f6f6}
+.service{background:#fafafa}
+.service h3{color:#0a0a0a}
+.contact-box{border:1px solid #0a0a0a;background:radial-gradient(ellipse at 90% 10%,#6d28d912,transparent 50%),#f6f6f6}
+.contact-box p{color:#444}
+.contact-box .btn{background:var(--gold);border-color:var(--gold)}
+footer{color:#666;border-top:1px solid #00000014}
+.intro{background:#fff}
+.intro .orb{background:#6d28d9;box-shadow:0 0 25px 10px #8b5cf688}
+.intro-title strong{background:linear-gradient(#0a0a0a,#555);-webkit-background-clip:text;background-clip:text}
+.nav-contact{color:#fff}
+.hero{background:radial-gradient(ellipse at 80% 30%,#8b5cf655,transparent 50%),radial-gradient(ellipse at 10% 90%,#6d28d933,transparent 45%),linear-gradient(140deg,#fff,#f3eeff 60%,#fff)!important}
+.eyebrow{display:inline-block;background:#6d28d9;color:#fff;padding:8px 14px;border-radius:30px;letter-spacing:2.5px}
+h1 span{-webkit-text-stroke:2px #6d28d9!important;color:#6d28d910}
+.hero-chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:34px}.hero-chips span{font-size:12px;border:1px solid #6d28d955;color:#4c1d95;background:#fff;padding:7px 13px;border-radius:30px}
+.ghost{background:#fff}
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}.step{border:1px solid var(--line);background:#fafafa;padding:20px}.step b{display:block;color:var(--gold);font-size:12px;letter-spacing:2px;margin-bottom:10px}.step span{font-size:14px;color:#333;line-height:1.5}
+.note{font-size:13px;color:#666;margin:-18px 0 26px;line-height:1.6}
+.cap{padding:10px 12px 12px;text-align:left}.cap b{display:block;font-size:13px;color:#0a0a0a}.cap small{font-size:11px;color:#666}
+@media(max-width:760px){.process{grid-template-columns:repeat(2,1fr)}}
+</style>
+
+<div class="intro" aria-hidden="true"><div class="orb"></div><div class="intro-title"><span>Creative portfolio</span><strong>JUNED</strong><span>JD STUDIOS · DESIGNER</span></div></div>
+<header><nav class="wrap"><a class="brand" href="#home">JD<span class="gold">.</span> STUDIOS</a><div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></div><a class="btn nav-contact" href="#contact">Let's Talk ↗</a></nav></header>
+<main>
+<section class="hero" id="home"><div class="wrap"><div class="hero-inner">
+<div class="eyebrow">Independent Graphic Designer · JD Studios</div>
+<h1>DESIGN<br><span>THAT SPEAKS.</span></h1>
+<p class="lead">I'm Juned, an independent graphic designer. I make clean, eye-catching posters, social media creatives and brand visuals that help small businesses and creators look professional.</p>
+<div class="hero-chips" style="margin:28px 0 0"><span>Posters</span><span>Social media ads</span><span>Logos &amp; branding</span><span>Thumbnails</span></div><div class="hero-actions"><a class="btn" href="#work">Explore My Work ↗</a><a class="ghost" href="#contact">Start a Project</a></div>
+</div></div><div class="hero-note">IDEAS INTO VISUAL IMPACT</div></section>
+<section id="about"><div class="wrap"><div class="section-top reveal"><div><div class="kicker">01 / About me</div><h2 class="section-title">A little about<br><span class="gold">the designer.</span></h2></div><p class="section-desc">Clear ideas, careful details and a simple process. Here is who you will be working with.</p></div>
+<div class="about-grid"><p class="about-copy reveal">I'm <strong>Juned</strong>, a young independent designer and the person behind <strong>JD Studios</strong>. I design posters, thumbnails, social media creatives and logos. I work one-on-one, so you talk directly to the designer, and every design is made from scratch for your project.</p><div class="stats reveal"><div class="stat"><b>Original</b><span>Made from scratch, no templates</span></div><div class="stat"><b>1-on-1</b><span>Work directly with the designer</span></div><div class="stat"><b>Revisions</b><span>Changes until you are happy</span></div><div class="stat"><b>WhatsApp</b><span>Quick replies, easy updates</span></div></div></div>
+<div class="process reveal"><div class="step"><b>01 BRIEF</b><span>You tell me what you need and who it is for.</span></div><div class="step"><b>02 CONCEPT</b><span>I send a first design idea.</span></div><div class="step"><b>03 REVISE</b><span>We fine-tune colours, text and layout.</span></div><div class="step"><b>04 DELIVER</b><span>Final files ready for print and social media.</span></div></div></div></section>
+<section id="services"><div class="wrap"><div class="section-top reveal"><div><div class="kicker">02 / What I do</div><h2 class="section-title">My <span class="gold">services.</span></h2></div><p class="section-desc">Design support for small businesses, creators and growing brands.</p></div>
+<div class="services">
+<div class="service reveal"><i>01</i><h3>Poster Design</h3></div><div class="service reveal"><i>02</i><h3>Logo Design</h3></div><div class="service reveal"><i>03</i><h3>Social Media Design</h3></div><div class="service reveal"><i>04</i><h3>Business Branding</h3></div><div class="service reveal"><i>05</i><h3>YouTube Thumbnails</h3></div><div class="service reveal"><i>06</i><h3>Banner Design</h3></div><div class="service reveal"><i>07</i><h3>3D Design</h3></div></div></div></section>
+<section id="work"><div class="wrap"><div class="section-top reveal"><div><div class="kicker">03 / Selected work</div><h2 class="section-title">Creative <span class="gold">showcase.</span></h2></div><p class="section-desc">Original poster concepts. Tap any poster to view it bigger.</p></div>
+<p class="note">These are my own concept designs for fictional brands, made to show my style across food, fintech, mobility, 3D and e-commerce. Your brand next.</p>
+<div id="gallery-root"></div></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact-box reveal"><div class="kicker">04 / Contact</div><h2>Have an idea?<br><span class="gold">Let's design it.</span></h2><p>Need a poster, logo, social media creative or brand identity? Send me a message on WhatsApp with a few details and I will get back to you.</p><a class="btn" href="https://wa.me/917701950780?text=Hi%20Juned%2C%20I%20want%20to%20discuss%20a%20design%20project.">Message Juned on WhatsApp ↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 <span class="gold">JD Studios</span> · Juned</span><span>Independent Graphic Designer</span><a href="#home">Back to top ↑</a></div></footer>
+<script>
+var M=[["Crunchly", "Food brand ad (concept)"], ["Paywise", "Fintech app ad (concept)"], ["Zipgo", "Ride-hailing ad (concept)"], ["Jelly Kicks", "3D playful ad (concept)"], ["Kartify", "E-commerce sale poster (concept)"], ["Splasho", "Beverage ad (concept)"], ["Shopora", "E-commerce phones poster (concept)"], ["Vayro", "Ride-hailing ad (concept)"], ["Novatrade", "Crypto trading ad (concept)"], ["Twistos", "Creative concept ad (concept)"], ["Popz", "Snack brand ad (concept)"], ["OrbPay", "Business banking ad (concept)"], ["Blinky", "3D app launch ad (concept)"]];var open=null;
+var g=document.getElementById('gallery-root');
+g.innerHTML='<div class="jd-gallery">'+M.map(function(m,i){return '<button type="button" data-i="'+i+'" aria-label="View poster '+(i+1)+' bigger"><img src="p/poster-'+(i+1)+'.jpg" alt="'+m[0]+' poster, '+m[1]+'" loading="lazy"><span class="cap"><b>'+m[0]+'</b><small>'+m[1]+'</small></span></button>'}).join('')+'</div><dialog id="dlg" class="jd-dialog"><img id="dimg" alt=""><div class="jd-bar"><button type="button" id="pv">\u2190 Prev</button><button type="button" id="cl">Close \u2715</button><button type="button" id="nx">Next \u2192</button></div></dialog>';
+var d=document.getElementById('dlg'),di=document.getElementById('dimg');
+function show(i){open=(i+M.length)%M.length;di.src='p/poster-'+(open+1)+'.jpg';di.alt=M[open][0]+' poster';if(!d.open)d.showModal();}
+g.querySelectorAll('.jd-gallery button').forEach(function(b){b.onclick=function(){show(+b.dataset.i)}});
+document.getElementById('pv').onclick=function(){show(open-1)};
+document.getElementById('nx').onclick=function(){show(open+1)};
+document.getElementById('cl').onclick=function(){d.close()};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+var ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ob.unobserve(e.target)}})},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){ob.observe(el)});
+</script></body></html>

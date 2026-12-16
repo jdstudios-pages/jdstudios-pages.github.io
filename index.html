@@ -3,7 +3,7 @@
 .jd-gallery button{all:unset;cursor:pointer;display:block;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff;transition:.25s}
 .jd-gallery button:hover,.jd-gallery button:focus-visible{border-color:var(--gold);transform:translateY(-4px);box-shadow:0 12px 35px #6d28d926}
 .jd-gallery .cap{display:block;padding:10px 12px 12px;text-align:left}.jd-gallery .cap b{display:block;font-size:13px;color:#0a0a0a}.jd-gallery .cap small{font-size:11px;color:#666}
-.jd-gallery img{display:block;width:100%;height:auto}
+.jd-gallery img{display:block;width:100%;height:auto}.jd-gallery img.land{aspect-ratio:4/5;object-fit:contain;background:#fff}
 @media(max-width:900px){.jd-gallery{grid-template-columns:repeat(2,1fr);gap:14px}}
 .jd-dialog{border:1px solid #0a0a0a;background:#fff;padding:0;max-width:min(92vw,640px);max-height:92vh;border-radius:6px;color:#0a0a0a}
 .jd-dialog::backdrop{background:#000000cc}
@@ -112,9 +112,9 @@ h1 span{-webkit-text-stroke:2px #6d28d9!important;color:#6d28d910}
 </main>
 <footer><div class="wrap foot"><span>© 2026 <span class="gold">JD Studios</span> · Juned</span><span>Independent Graphic Designer</span><a href="#home">Back to top ↑</a></div></footer>
 <script>
-var M=[["Crunchly", "Food brand ad (concept)"], ["Paywise", "Fintech app ad (concept)"], ["Zipgo", "Ride-hailing ad (concept)"], ["Jelly Kicks", "3D playful ad (concept)"], ["Kartify", "E-commerce sale poster (concept)"], ["Splasho", "Beverage ad (concept)"], ["Shopora", "E-commerce phones poster (concept)"], ["Vayro", "Ride-hailing ad (concept)"], ["Novatrade", "Crypto trading ad (concept)"], ["Twistos", "Creative concept ad (concept)"], ["Popz", "Snack brand ad (concept)"], ["OrbPay", "Business banking ad (concept)"], ["Blinky", "3D app launch ad (concept)"]];var open=null;
+var M=[["Crunchly", "Food brand ad (concept)"], ["Paywise", "Fintech app ad (concept)"], ["Zipgo", "Ride-hailing ad (concept)"], ["Jelly Kicks", "3D playful ad (concept)"], ["Kartify", "E-commerce sale poster (concept)"], ["Splasho", "Beverage ad (concept)"], ["Shopora", "E-commerce phones poster (concept)"], ["Vayro", "Ride-hailing ad (concept)"], ["Novatrade", "Crypto trading ad (concept)"], ["Twistos", "Creative concept ad (concept)"], ["Popz", "Snack brand ad (concept)"], ["OrbPay", "Business banking ad (concept)"], ["Blinky", "3D app launch ad (concept)"], ["Meadowleaf", "Skincare ad (concept)", "land"]];var open=null;
 var g=document.getElementById('gallery-root');
-g.innerHTML='<div class="jd-gallery">'+M.map(function(m,i){return '<button type="button" data-i="'+i+'" aria-label="View poster '+(i+1)+' bigger"><img src="p/poster-'+(i+1)+'.jpg" alt="'+m[0]+' poster, '+m[1]+'" loading="lazy"><span class="cap"><b>'+m[0]+'</b><small>'+m[1]+'</small></span></button>'}).join('')+'</div><dialog id="dlg" class="jd-dialog"><img id="dimg" alt=""><div class="jd-bar"><button type="button" id="pv">\u2190 Prev</button><button type="button" id="cl">Close \u2715</button><button type="button" id="nx">Next \u2192</button></div></dialog>';
+g.innerHTML='<div class="jd-gallery">'+M.map(function(m,i){return '<button type="button" data-i="'+i+'" aria-label="View poster '+(i+1)+' bigger"><img src="p/poster-'+(i+1)+'.jpg" alt="'+m[0]+' poster, '+m[1]+'" loading="lazy"'+(m[2]?' class="'+m[2]+'"':'')+'><span class="cap"><b>'+m[0]+'</b><small>'+m[1]+'</small></span></button>'}).join('')+'</div><dialog id="dlg" class="jd-dialog"><img id="dimg" alt=""><div class="jd-bar"><button type="button" id="pv">\u2190 Prev</button><button type="button" id="cl">Close \u2715</button><button type="button" id="nx">Next \u2192</button></div></dialog>';
 var d=document.getElementById('dlg'),di=document.getElementById('dimg');
 function show(i){open=(i+M.length)%M.length;di.src='p/poster-'+(open+1)+'.jpg';di.alt=M[open][0]+' poster';if(!d.open)d.showModal();}
 g.querySelectorAll('.jd-gallery button').forEach(function(b){b.onclick=function(){show(+b.dataset.i)}});

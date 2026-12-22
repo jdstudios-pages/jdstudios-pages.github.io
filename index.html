@@ -88,22 +88,28 @@ h1 span{-webkit-text-stroke:2px #6d28d9!important;color:#6d28d910}
 .note{font-size:13px;color:#666;margin:-18px 0 26px;line-height:1.6}
 .cap{padding:10px 12px 12px;text-align:left}.cap b{display:block;font-size:13px;color:#0a0a0a}.cap small{font-size:11px;color:#666}
 @media(max-width:760px){.process{grid-template-columns:repeat(2,1fr)}}
-/* video / reels section */
-.video-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:22px;align-items:start}
-.vcard{display:flex;flex-direction:column;border:1px solid var(--line);background:#fafafa;border-radius:6px;padding:12px}
-.vwrap{display:flex;align-items:center;justify-content:center;background:#0a0a0a;border-radius:4px;overflow:hidden}
-.vwrap.wide video{display:block;width:100%;height:auto}
-.vwrap.tall{padding:10px}.vwrap.tall video{display:block;width:auto;max-width:100%;max-height:430px;border-radius:3px}
-.vmeta{padding:14px 4px 2px}.vmeta b{display:block;font-size:14px;color:#0a0a0a;letter-spacing:-.2px}
-.vmeta small{display:block;font-size:11px;color:#666;margin-top:4px;letter-spacing:.4px;text-transform:uppercase}
-.vmeta p{margin:9px 0 0;font-size:13px;line-height:1.6;color:#555}
-@media(max-width:760px){.video-grid{grid-template-columns:1fr}.vwrap.tall video{max-height:520px}}
-/* phones: keep the nav exactly as it was before the video section */
-@media(max-width:760px){nav .links a[href="#video"]{display:none}}
+/* inline video: the typography reel in About + the UGC tile inside the poster grid */
+.about-grid{display:block}.about-copy{max-width:880px}
+.about-reel{margin:36px 0 34px}
+.reel-frame{position:relative;background:#0a0a0a;border-radius:6px;overflow:hidden;aspect-ratio:16/9}
+.reel-frame video{display:block;width:100%;height:100%;object-fit:cover}
+.reel-cap{display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-top:10px;flex-wrap:wrap}
+.reel-cap b{font-size:13px;color:#0a0a0a}.reel-cap small{font-size:11px;color:#666;letter-spacing:.4px;text-transform:uppercase}
+.snd{position:absolute;right:10px;bottom:10px;background:#000000b3;color:#fff;border:1px solid #ffffff45;border-radius:30px;padding:6px 12px;font-size:11px;letter-spacing:.4px;cursor:pointer;backdrop-filter:blur(6px)}
+.snd:hover{background:#6d28d9;border-color:#6d28d9}
+.stats{grid-template-columns:repeat(4,1fr)}
+.ugc-band{grid-column:1/-1;display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;border:1px solid var(--line);background:#f6f6f6;border-radius:6px;padding:16px 22px}
+.ugc-frame{position:relative;width:232px;aspect-ratio:9/16;background:#0a0a0a;border-radius:4px;overflow:hidden;justify-self:center}
+.ugc-frame video{display:block;width:100%;height:100%;object-fit:cover}
+.ugc-copy small{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.ugc-copy b{display:block;font-size:clamp(22px,3vw,32px);letter-spacing:-1px;margin:10px 0 8px;color:#0a0a0a}
+.ugc-copy p{margin:0;font-size:14px;line-height:1.65;color:#555;max-width:520px}
+@media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:760px){.about-reel{margin:26px 0}.reel-cap small{text-transform:none;letter-spacing:0}.ugc-band{grid-template-columns:1fr;gap:16px;padding:16px}.ugc-frame{width:206px}}
 </style>
 
 <div class="intro" aria-hidden="true"><div class="orb"></div><div class="intro-title"><span>Creative portfolio</span><strong>JUNED</strong><span>JD STUDIOS · DESIGNER</span></div></div>
-<header><nav class="wrap"><a class="brand" href="#home">JD<span class="gold">.</span> STUDIOS</a><div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#video">Video</a><a href="#contact">Contact</a></div><a class="btn nav-contact" href="#contact">Let's Talk ↗</a></nav></header>
+<header><nav class="wrap"><a class="brand" href="#home">JD<span class="gold">.</span> STUDIOS</a><div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></div><a class="btn nav-contact" href="#contact">Let's Talk ↗</a></nav></header>
 <main>
 <section class="hero" id="home"><div class="wrap"><div class="hero-inner">
 <div class="eyebrow">Independent Graphic Designer · JD Studios</div>
@@ -112,7 +118,9 @@ h1 span{-webkit-text-stroke:2px #6d28d9!important;color:#6d28d910}
 <div class="hero-chips" style="margin:28px 0 0"><span>Posters</span><span>Social media ads</span><span>Logos &amp; branding</span><span>Thumbnails</span></div><div class="hero-actions"><a class="btn" href="#work">Explore My Work ↗</a><a class="ghost" href="#contact">Start a Project</a></div>
 </div></div><div class="hero-note">IDEAS INTO VISUAL IMPACT</div></section>
 <section id="about"><div class="wrap"><div class="section-top reveal"><div><div class="kicker">01 / About me</div><h2 class="section-title">A little about<br><span class="gold">the designer.</span></h2></div><p class="section-desc">Clear ideas, careful details and a simple process. Here is who you will be working with.</p></div>
-<div class="about-grid"><p class="about-copy reveal">I'm <strong>Juned</strong>, a young independent designer and the person behind <strong>JD Studios</strong>. I design posters, thumbnails, social media creatives and logos. I work one-on-one, so you talk directly to the designer, and every design is made from scratch for your project.</p><div class="stats reveal"><div class="stat"><b>Original</b><span>Made from scratch, no templates</span></div><div class="stat"><b>1-on-1</b><span>Work directly with the designer</span></div><div class="stat"><b>Revisions</b><span>Changes until you are happy</span></div><div class="stat"><b>WhatsApp</b><span>Quick replies, easy updates</span></div></div></div>
+<div class="about-grid"><p class="about-copy reveal">I'm <strong>Juned</strong>, a young independent designer and the person behind <strong>JD Studios</strong>. I design posters, thumbnails, social media creatives and logos. I work one-on-one, so you talk directly to the designer, and every design is made from scratch for your project.</p>
+<div class="about-reel reveal"><div class="reel-frame"><video data-auto muted loop playsinline preload="metadata" poster="v/taal-poster.jpg" aria-label="Kinetic typography reel by JD Studios"><source src="v/taal-typography.mp4" type="video/mp4"></video><button class="snd" type="button" aria-pressed="false">Sound off</button></div><div class="reel-cap"><b>Kinetic Typography Reel</b><small>Motion typography · 16:9 · 15 s</small></div></div>
+<div class="stats reveal"><div class="stat"><b>Original</b><span>Made from scratch, no templates</span></div><div class="stat"><b>1-on-1</b><span>Work directly with the designer</span></div><div class="stat"><b>Revisions</b><span>Changes until you are happy</span></div><div class="stat"><b>WhatsApp</b><span>Quick replies, easy updates</span></div></div></div>
 <div class="process reveal"><div class="step"><b>01 BRIEF</b><span>You tell me what you need and who it is for.</span></div><div class="step"><b>02 CONCEPT</b><span>I send a first design idea.</span></div><div class="step"><b>03 REVISE</b><span>We fine-tune colours, text and layout.</span></div><div class="step"><b>04 DELIVER</b><span>Final files ready for print and social media.</span></div></div></div></section>
 <section id="services"><div class="wrap"><div class="section-top reveal"><div><div class="kicker">02 / What I do</div><h2 class="section-title">My <span class="gold">services.</span></h2></div><p class="section-desc">Design support for small businesses, creators and growing brands.</p></div>
 <div class="services">
@@ -120,18 +128,14 @@ h1 span{-webkit-text-stroke:2px #6d28d9!important;color:#6d28d910}
 <section id="work"><div class="wrap"><div class="section-top reveal"><div><div class="kicker">03 / Selected work</div><h2 class="section-title">Creative <span class="gold">showcase.</span></h2></div><p class="section-desc">Original poster concepts. Tap any poster to view it bigger.</p></div>
 <p class="note">These are my own concept designs for fictional brands, made to show my style across food, fintech, mobility, 3D and e-commerce. Your brand next.</p>
 <div id="gallery-root"></div></div></div></section>
-<section id="video"><div class="wrap"><div class="section-top reveal"><div><div class="kicker">04 / Motion work</div><h2 class="section-title">Design that <span class="gold">moves.</span></h2></div><p class="section-desc">Short-form video work: kinetic typography and creator-led ad creative. Tap play.</p></div>
-<div class="video-grid">
-<div class="vcard reveal"><div class="vwrap wide"><video controls playsinline preload="metadata" poster="v/taal-poster.jpg"><source src="v/taal-typography.mp4" type="video/mp4">Your browser cannot play this video. <a href="v/taal-typography.mp4">Download it</a>.</video></div><div class="vmeta"><b>Kinetic Typography Reel</b><small>Motion typography · 16:9 · 15 s</small><p>Bold type, clean timing and a direct call to action, built for a poster-design promo in Hinglish.</p></div></div>
-<div class="vcard reveal"><div class="vwrap tall"><video controls playsinline preload="metadata" poster="v/ugc-poster.jpg"><source src="v/ugc-ad.mp4" type="video/mp4">Your browser cannot play this video. <a href="v/ugc-ad.mp4">Download it</a>.</video></div><div class="vmeta"><b>UGC Ad Creative</b><small>Creator-led ad · 9:16 · 8 s</small><p>Vertical ad concept with a creator holding the product on screen and a DM end card.</p></div></div>
-</div></div></section>
-<section id="contact"><div class="wrap"><div class="contact-box reveal"><div class="kicker">05 / Contact</div><h2>Have an idea?<br><span class="gold">Let's design it.</span></h2><p>Need a poster, logo, social media creative or brand identity? Send me a message on WhatsApp with a few details and I will get back to you.</p><a class="btn" href="https://wa.me/917701950780?text=Hi%20Juned%2C%20I%20want%20to%20discuss%20a%20design%20project.">Message Juned on WhatsApp ↗</a></div></div></section>
+<section id="contact"><div class="wrap"><div class="contact-box reveal"><div class="kicker">04 / Contact</div><h2>Have an idea?<br><span class="gold">Let's design it.</span></h2><p>Need a poster, logo, social media creative or brand identity? Send me a message on WhatsApp with a few details and I will get back to you.</p><a class="btn" href="https://wa.me/917701950780?text=Hi%20Juned%2C%20I%20want%20to%20discuss%20a%20design%20project.">Message Juned on WhatsApp ↗</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© 2026 <span class="gold">JD Studios</span> · Juned</span><span>Independent Graphic Designer</span><a href="#home">Back to top ↑</a></div></footer>
 <script>
 var M=[["Crunchly", "Food brand ad (concept)"], ["Paywise", "Fintech app ad (concept)"], ["Zipgo", "Ride-hailing ad (concept)"], ["Jelly Kicks", "3D playful ad (concept)"], ["Kartify", "E-commerce sale poster (concept)"], ["Splasho", "Beverage ad (concept)"], ["Shopora", "E-commerce phones poster (concept)"], ["Vayro", "Ride-hailing ad (concept)"], ["Novatrade", "Crypto trading ad (concept)"], ["Twistos", "Creative concept ad (concept)"], ["Popz", "Snack brand ad (concept)"], ["OrbPay", "Business banking ad (concept)"], ["Blinky", "3D app launch ad (concept)"], ["Meadowleaf", "Skincare ad (concept)", "land"]];var open=null;
 var g=document.getElementById('gallery-root');
-g.innerHTML='<div class="jd-gallery">'+M.map(function(m,i){return '<button type="button" data-i="'+i+'" aria-label="View poster '+(i+1)+' bigger"><img src="p/poster-'+(i+1)+'.jpg" alt="'+m[0]+' poster, '+m[1]+'" loading="lazy"'+(m[2]?' class="'+m[2]+'"':'')+'><span class="cap"><b>'+m[0]+'</b><small>'+m[1]+'</small></span></button>'}).join('')+'</div><dialog id="dlg" class="jd-dialog"><img id="dimg" alt=""><div class="jd-bar"><button type="button" id="pv">\u2190 Prev</button><button type="button" id="cl">Close \u2715</button><button type="button" id="nx">Next \u2192</button></div></dialog>';
+var UGC='<div class="ugc-band"><div class="ugc-frame"><video data-auto muted loop playsinline preload="metadata" poster="v/ugc-poster.jpg" aria-label="UGC ad creative by JD Studios"><source src="v/ugc-ad.mp4" type="video/mp4"></video><button class="snd" type="button" aria-pressed="false">Sound off</button></div><div class="ugc-copy"><small>Video · UGC ad creative · 9:16</small><b>Creator-led vertical ad</b><p>A short vertical ad concept with a creator holding the product on screen and a DM end card. Built for Reels, Shorts and Stories.</p></div></div>';
+g.innerHTML='<div class="jd-gallery">'+M.map(function(m,i){return (i===4?UGC:'')+'<button type="button" data-i="'+i+'" aria-label="View poster '+(i+1)+' bigger"><img src="p/poster-'+(i+1)+'.jpg" alt="'+m[0]+' poster, '+m[1]+'" loading="lazy"'+(m[2]?' class="'+m[2]+'"':'')+'><span class="cap"><b>'+m[0]+'</b><small>'+m[1]+'</small></span></button>'}).join('')+'</div><dialog id="dlg" class="jd-dialog"><img id="dimg" alt=""><div class="jd-bar"><button type="button" id="pv">\u2190 Prev</button><button type="button" id="cl">Close \u2715</button><button type="button" id="nx">Next \u2192</button></div></dialog>';
 var d=document.getElementById('dlg'),di=document.getElementById('dimg');
 function show(i){open=(i+M.length)%M.length;di.src='p/poster-'+(open+1)+'.jpg';di.alt=M[open][0]+' poster';if(!d.open)d.showModal();}
 g.querySelectorAll('.jd-gallery button').forEach(function(b){b.onclick=function(){show(+b.dataset.i)}});
@@ -141,4 +145,7 @@ document.getElementById('cl').onclick=function(){d.close()};
 d.addEventListener('click',function(e){if(e.target===d)d.close()});
 var ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ob.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll('.reveal').forEach(function(el){ob.observe(el)});
+var AV=[].slice.call(document.querySelectorAll('video[data-auto]'));
+if(AV.length&&'IntersectionObserver' in window){var vob=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}}else{if(!v.paused)v.pause()}})},{threshold:.25});AV.forEach(function(v){vob.observe(v)});}
+document.querySelectorAll('.snd').forEach(function(b){b.onclick=function(e){e.preventDefault();var v=b.parentNode.querySelector('video');if(v.muted){v.muted=false;v.volume=1;b.textContent='Sound on';b.setAttribute('aria-pressed','true')}else{v.muted=true;b.textContent='Sound off';b.setAttribute('aria-pressed','false')}}});
 </script></body></html>

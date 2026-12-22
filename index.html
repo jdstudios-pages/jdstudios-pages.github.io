@@ -88,10 +88,20 @@ h1 span{-webkit-text-stroke:2px #6d28d9!important;color:#6d28d910}
 .note{font-size:13px;color:#666;margin:-18px 0 26px;line-height:1.6}
 .cap{padding:10px 12px 12px;text-align:left}.cap b{display:block;font-size:13px;color:#0a0a0a}.cap small{font-size:11px;color:#666}
 @media(max-width:760px){.process{grid-template-columns:repeat(2,1fr)}}
+/* video / reels section */
+.video-grid{display:grid;grid-template-columns:1.5fr .8fr;gap:22px;align-items:start}
+.vcard{display:flex;flex-direction:column;border:1px solid var(--line);background:#fafafa;border-radius:6px;padding:12px}
+.vwrap{display:flex;align-items:center;justify-content:center;background:#0a0a0a;border-radius:4px;overflow:hidden}
+.vwrap.wide video{display:block;width:100%;height:auto}
+.vwrap.tall{padding:10px}.vwrap.tall video{display:block;width:auto;max-width:100%;max-height:430px;border-radius:3px}
+.vmeta{padding:14px 4px 2px}.vmeta b{display:block;font-size:14px;color:#0a0a0a;letter-spacing:-.2px}
+.vmeta small{display:block;font-size:11px;color:#666;margin-top:4px;letter-spacing:.4px;text-transform:uppercase}
+.vmeta p{margin:9px 0 0;font-size:13px;line-height:1.6;color:#555}
+@media(max-width:760px){.video-grid{grid-template-columns:1fr}.vwrap.tall video{max-height:520px}}
 </style>
 
 <div class="intro" aria-hidden="true"><div class="orb"></div><div class="intro-title"><span>Creative portfolio</span><strong>JUNED</strong><span>JD STUDIOS · DESIGNER</span></div></div>
-<header><nav class="wrap"><a class="brand" href="#home">JD<span class="gold">.</span> STUDIOS</a><div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#contact">Contact</a></div><a class="btn nav-contact" href="#contact">Let's Talk ↗</a></nav></header>
+<header><nav class="wrap"><a class="brand" href="#home">JD<span class="gold">.</span> STUDIOS</a><div class="links"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#work">Work</a><a href="#video">Video</a><a href="#contact">Contact</a></div><a class="btn nav-contact" href="#contact">Let's Talk ↗</a></nav></header>
 <main>
 <section class="hero" id="home"><div class="wrap"><div class="hero-inner">
 <div class="eyebrow">Independent Graphic Designer · JD Studios</div>
@@ -108,7 +118,12 @@ h1 span{-webkit-text-stroke:2px #6d28d9!important;color:#6d28d910}
 <section id="work"><div class="wrap"><div class="section-top reveal"><div><div class="kicker">03 / Selected work</div><h2 class="section-title">Creative <span class="gold">showcase.</span></h2></div><p class="section-desc">Original poster concepts. Tap any poster to view it bigger.</p></div>
 <p class="note">These are my own concept designs for fictional brands, made to show my style across food, fintech, mobility, 3D and e-commerce. Your brand next.</p>
 <div id="gallery-root"></div></div></div></section>
-<section id="contact"><div class="wrap"><div class="contact-box reveal"><div class="kicker">04 / Contact</div><h2>Have an idea?<br><span class="gold">Let's design it.</span></h2><p>Need a poster, logo, social media creative or brand identity? Send me a message on WhatsApp with a few details and I will get back to you.</p><a class="btn" href="https://wa.me/917701950780?text=Hi%20Juned%2C%20I%20want%20to%20discuss%20a%20design%20project.">Message Juned on WhatsApp ↗</a></div></div></section>
+<section id="video"><div class="wrap"><div class="section-top reveal"><div><div class="kicker">04 / Motion work</div><h2 class="section-title">Design that <span class="gold">moves.</span></h2></div><p class="section-desc">Short-form video work: kinetic typography and creator-led ad creative. Tap play.</p></div>
+<div class="video-grid">
+<div class="vcard reveal"><div class="vwrap wide"><video controls playsinline preload="metadata" poster="v/taal-poster.jpg"><source src="v/taal-typography.mp4" type="video/mp4">Your browser cannot play this video. <a href="v/taal-typography.mp4">Download it</a>.</video></div><div class="vmeta"><b>Kinetic Typography Reel</b><small>Motion typography · 16:9 · 15 s</small><p>Bold type, clean timing and a direct call to action, built for a poster-design promo in Hinglish.</p></div></div>
+<div class="vcard reveal"><div class="vwrap tall"><video controls playsinline preload="metadata" poster="v/ugc-poster.jpg"><source src="v/ugc-ad.mp4" type="video/mp4">Your browser cannot play this video. <a href="v/ugc-ad.mp4">Download it</a>.</video></div><div class="vmeta"><b>UGC Ad Creative</b><small>Creator-led ad · 9:16 · 8 s</small><p>Vertical ad concept with a creator holding the product on screen and a DM end card.</p></div></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="contact-box reveal"><div class="kicker">05 / Contact</div><h2>Have an idea?<br><span class="gold">Let's design it.</span></h2><p>Need a poster, logo, social media creative or brand identity? Send me a message on WhatsApp with a few details and I will get back to you.</p><a class="btn" href="https://wa.me/917701950780?text=Hi%20Juned%2C%20I%20want%20to%20discuss%20a%20design%20project.">Message Juned on WhatsApp ↗</a></div></div></section>
 </main>
 <footer><div class="wrap foot"><span>© 2026 <span class="gold">JD Studios</span> · Juned</span><span>Independent Graphic Designer</span><a href="#home">Back to top ↑</a></div></footer>
 <script>

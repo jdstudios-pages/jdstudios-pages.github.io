@@ -105,7 +105,7 @@ h1 span{-webkit-text-stroke:2px #6d28d9!important;color:#6d28d910}
 .ugc-copy b{display:block;font-size:clamp(22px,3vw,32px);letter-spacing:-1px;margin:10px 0 8px;color:#0a0a0a}
 .ugc-copy p{margin:0;font-size:14px;line-height:1.65;color:#555;max-width:520px}
 @media(max-width:900px){.stats{grid-template-columns:repeat(2,1fr)}.ugc-band{grid-column:1/-1}}
-@media(max-width:760px){.about-reel{margin:26px 0}.reel-cap small{text-transform:none;letter-spacing:0}.ugc-band{grid-template-columns:1fr;gap:16px;padding:16px}.ugc-frame{width:206px}}
+@media(max-width:760px){.about-reel{margin:26px 0}.reel-cap small{text-transform:none;letter-spacing:0}.ugc-band{grid-template-columns:1fr;gap:16px;padding:16px}.ugc-frame{width:240px}}
 </style>
 
 <div class="intro" aria-hidden="true"><div class="orb"></div><div class="intro-title"><span>Creative portfolio</span><strong>JUNED</strong><span>JD STUDIOS · DESIGNER</span></div></div>
@@ -138,7 +138,7 @@ var UGC='<div class="ugc-band"><div class="ugc-frame"><video data-auto muted loo
 g.innerHTML='<div class="jd-gallery">'+M.map(function(m,i){return (i===4?UGC:'')+'<button type="button" data-i="'+i+'" aria-label="View poster '+(i+1)+' bigger"><img src="p/poster-'+(i+1)+'.jpg" alt="'+m[0]+' poster, '+m[1]+'" loading="lazy"'+(m[2]?' class="'+m[2]+'"':'')+'><span class="cap"><b>'+m[0]+'</b><small>'+m[1]+'</small></span></button>'}).join('')+'</div><dialog id="dlg" class="jd-dialog"><img id="dimg" alt=""><div class="jd-bar"><button type="button" id="pv">\u2190 Prev</button><button type="button" id="cl">Close \u2715</button><button type="button" id="nx">Next \u2192</button></div></dialog>';
 var d=document.getElementById('dlg'),di=document.getElementById('dimg');
 function show(i){open=(i+M.length)%M.length;di.src='p/poster-'+(open+1)+'.jpg';di.alt=M[open][0]+' poster';if(!d.open)d.showModal();}
-g.querySelectorAll('.jd-gallery button').forEach(function(b){b.onclick=function(){show(+b.dataset.i)}});
+g.querySelectorAll('.jd-gallery button[data-i]').forEach(function(b){b.onclick=function(){show(+b.dataset.i)}});
 document.getElementById('pv').onclick=function(){show(open-1)};
 document.getElementById('nx').onclick=function(){show(open+1)};
 document.getElementById('cl').onclick=function(){d.close()};

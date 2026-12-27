@@ -93,6 +93,17 @@ section{padding:100px 0;border-top:1px solid #00000014}
 .snd{position:absolute;right:12px;bottom:12px;background:#000000b3;color:#fff;border:1px solid #ffffff45;border-radius:30px;padding:6px 12px;font-size:11px;letter-spacing:.4px;cursor:pointer;backdrop-filter:blur(6px)}
 .snd:hover{background:var(--purple);border-color:var(--purple)}
 
+/* video work */
+.vgrid{display:grid;gap:18px}
+.vcard{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:40px;align-items:center;border:1px solid var(--line);background:#fafafa;border-radius:8px;padding:26px}
+.vframe{position:relative;aspect-ratio:9/16;background:#0a0a0a;border-radius:8px;overflow:hidden;border:1px solid #0a0a0a;width:100%;max-width:300px}
+.vframe video{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+.vmeta small{display:block;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:var(--purple);font-weight:700}
+.vmeta h3{font-size:clamp(22px,3vw,32px);letter-spacing:-1px;margin:10px 0 12px;line-height:1.05}
+.vmeta p{margin:0 0 16px;font-size:14px;line-height:1.7;color:var(--muted);max-width:520px}
+.vmeta .vtags{display:flex;gap:8px;flex-wrap:wrap}
+.vmeta .vtags span{font-size:11px;border:1px solid var(--line);border-radius:20px;padding:5px 11px;color:#444;background:#fff}
+
 /* services */
 .services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .service{padding:26px 22px;min-height:158px;border:1px solid var(--line);background:#fafafa;border-radius:6px;transition:.22s;display:flex;flex-direction:column}
@@ -139,6 +150,8 @@ footer{padding:30px 0;color:#666;font-size:12px;border-top:1px solid #00000014}
 
 @media(max-width:900px){
  .about-row{grid-template-columns:1fr;gap:26px;justify-items:stretch}
+ .vcard{grid-template-columns:1fr;gap:20px;padding:18px}
+ .vframe{max-width:320px}
  .about-row .stats{width:100%}
  .reelv{max-width:none}
  .stats{grid-template-columns:repeat(2,1fr)}
@@ -178,7 +191,7 @@ footer{padding:30px 0;color:#666;font-size:12px;border-top:1px solid #00000014}
 <header>
  <nav class="wrap">
   <a class="brand" href="#home">JD<span class="gold">.</span> STUDIOS</a>
-  <div class="links"><a href="#home">Home</a><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+  <div class="links"><a href="#home">Home</a><a href="#work">Work</a><a href="#video">Video</a><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></div>
   <a class="btn nav-contact" href="#contact">Let's Talk ↗</a>
  </nav>
 </header>
@@ -289,9 +302,31 @@ footer{padding:30px 0;color:#666;font-size:12px;border-top:1px solid #00000014}
 
 
 
+<section id="video">
+ <div class="wrap">
+  <div class="section-top reveal">
+   <div><div class="kicker">04 / Video work</div><h2 class="section-title">Short-form <span class="gold">video.</span></h2></div>
+   <p class="section-desc">Vertical video made for phone screens. It plays muted while you scroll, and the sound button turns the audio on.</p>
+  </div>
+  <div class="vgrid">
+
+   <article class="vcard reveal">
+    <div class="vframe"><video data-auto muted loop playsinline preload="metadata" poster="v/vwork-01.jpg" aria-label="Vertical short-form video: two people talking in a living room"><source src="v/vwork-01.mp4" type="video/mp4"></video><button class="snd" type="button" aria-pressed="false">Sound off</button></div>
+    <div class="vmeta">
+     <small>Video · Vertical</small>
+     <h3>Short-form spot</h3>
+     <p>A ten-second vertical video, shot and cut for phone screens. Same approach as the sites: nothing wasted, and it plays while you read.</p>
+     <div class="vtags"><span>Vertical 9:16</span><span>10 sec</span><span>Sound on tap</span></div>
+    </div>
+   </article>
+
+  </div>
+ </div>
+</section>
+
 <section id="contact">
  <div class="wrap"><div class="contact-box reveal">
-  <div class="kicker">04 / Contact</div>
+  <div class="kicker">05 / Contact</div>
   <h2>Have a project?<br><span class="gold">Let's build it.</span></h2>
   <p>Send me a message on WhatsApp with what your business does and what you need the site to do. I will reply with a plan, a timeline and a price. No long forms.</p>
   <a class="btn" href="https://wa.me/917701950780?text=Hi%20Juned%2C%20I%20want%20to%20discuss%20a%20website." target="_blank" rel="noopener">Message Juned on WhatsApp ↗</a>

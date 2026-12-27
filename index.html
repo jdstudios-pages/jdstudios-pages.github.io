@@ -117,13 +117,6 @@ section{padding:100px 0;border-top:1px solid #00000014}
 .proj-link:hover{color:var(--purple);border-color:var(--purple)}
 .proj--soon .browser,.proj--soon .phone{filter:grayscale(1);opacity:.9}
 
-/* vertical video tile */
-.vwork{display:grid;grid-template-columns:1fr auto;gap:38px;align-items:center;border:1px solid var(--line);background:var(--soft);border-radius:8px;padding:26px 30px;margin-top:52px}
-.vframe{position:relative;width:236px;aspect-ratio:9/16;background:#0a0a0a;border-radius:6px;overflow:hidden}
-.vframe video{display:block;width:100%;height:100%;object-fit:cover}
-.vcopy small{display:block;font-size:10.5px;letter-spacing:2px;text-transform:uppercase;color:var(--purple);font-weight:700}
-.vcopy b{display:block;font-size:clamp(20px,2.6vw,28px);letter-spacing:-.8px;margin:10px 0 8px}
-.vcopy p{margin:0;font-size:14px;line-height:1.7;color:var(--muted);max-width:520px}
 
 /* contact + footer */
 .contact-box{border:1px solid var(--ink);border-radius:8px;padding:clamp(28px,6vw,62px);background:radial-gradient(ellipse at 90% 10%,#6d28d912,transparent 50%),#f6f6f6}
@@ -143,8 +136,6 @@ footer{padding:30px 0;color:#666;font-size:12px;border-top:1px solid #00000014}
  .proj,.proj:nth-child(even){grid-template-columns:1fr;gap:26px}
  .proj:nth-child(even) .proj-shot{order:0}
  .phone{width:86px;right:-8px;bottom:-18px}
- .vwork{grid-template-columns:1fr;gap:18px;padding:18px}
- .vframe{width:200px}
 }
 @media(max-width:760px){
  nav{height:64px}
@@ -212,10 +203,6 @@ footer{padding:30px 0;color:#666;font-size:12px;border-top:1px solid #00000014}
    <div class="step"><b>03 BUILD</b><span>I build every page, mobile-first, and test it on a phone.</span></div>
    <div class="step"><b>04 LIVE</b><span>Your site goes on your own link, with the files handed over.</span></div>
   </div>
-  <div class="reel reveal">
-   <div class="reel-frame"><video data-auto muted loop playsinline preload="metadata" poster="v/taal-poster.jpg" aria-label="Kinetic typography reel by JD Studios"><source src="v/taal-typography.mp4" type="video/mp4"></video><button class="snd" type="button" aria-pressed="false">Sound off</button></div>
-   <div class="reel-cap"><b>Motion and type</b><small>Kinetic typography · 16:9</small></div>
-  </div>
  </div>
 </section>
 
@@ -266,12 +253,9 @@ footer{padding:30px 0;color:#666;font-size:12px;border-top:1px solid #00000014}
     <a class="proj-shot" href="#home">
      <div class="browser">
       <div class="browser-bar"><i></i><i></i><i></i><span>jdstudios-pages.github.io</span></div>
-      <div class="selfshot">
-       <div class="selfshot-top"><span>JD<span style="color:#6d28d9">.</span> STUDIOS</span><span class="selfshot-nav">Work · Services · About · Contact</span></div>
-       <div class="selfshot-h">WEBSITES<br><em>THAT SELL.</em></div>
-       <div class="selfshot-chips"><span>Website design</span><span>UI/UX</span><span>E-commerce</span></div>
-      </div>
+      <img src="w/site-desktop.jpg" alt="This portfolio site on a desktop screen" loading="lazy" width="1504" height="764">
      </div>
+     <div class="phone"><img src="w/site-mobile.jpg" alt="This portfolio site on a phone" loading="lazy" width="390" height="844"></div>
     </a>
     <div class="proj-meta">
      <small>Portfolio · Live</small>
@@ -283,25 +267,10 @@ footer{padding:30px 0;color:#666;font-size:12px;border-top:1px solid #00000014}
    </article>
 
   </div>
-
-  <div class="vwork reveal">
-   <div class="vcopy"><small>Ad creative · 9:16</small><b>Vertical ad for a product brand</b><p>A short creator-style ad built for Reels, Shorts and Stories. The same design work that goes behind a landing page, cut for the feed instead.</p></div>   <div class="vframe"><video data-auto muted loop playsinline preload="metadata" poster="v/ugc-poster.jpg" aria-label="UGC ad creative by JD Studios"><source src="v/ugc-ad.mp4" type="video/mp4"></video><button class="snd" type="button" aria-pressed="false">Sound off</button></div>
-
-  </div>
  </div>
 </section>
 
-<style>
-.browser{container-type:inline-size}
-.selfshot{aspect-ratio:1504/764;padding:5.5cqw 7cqw;display:flex;flex-direction:column;justify-content:center;gap:2.2cqw;
-background:radial-gradient(ellipse at 80% 28%,#8b5cf655,transparent 50%),radial-gradient(ellipse at 8% 92%,#6d28d933,transparent 45%),linear-gradient(140deg,#fff,#f5f0ff 60%,#fff)}
-.selfshot-top{display:flex;justify-content:space-between;align-items:center;font-size:1.75cqw;font-weight:800;letter-spacing:.12cqw}
-.selfshot-nav{font-weight:400;color:#555;font-size:1.4cqw;letter-spacing:.04cqw}
-.selfshot-h{font-size:8.2cqw;line-height:.9;letter-spacing:-.42cqw;font-weight:900;color:#0a0a0a}
-.selfshot-h em{display:block;font-style:normal;color:#6d28d912;-webkit-text-stroke:.22cqw #6d28d9}
-.selfshot-chips{display:flex;gap:1.1cqw;font-size:1.35cqw;color:#4c1d95}
-.selfshot-chips span{border:1px solid #6d28d955;border-radius:3cqw;padding:.75cqw 1.5cqw;background:#fff}
-</style>
+
 
 <section id="contact">
  <div class="wrap"><div class="contact-box reveal">

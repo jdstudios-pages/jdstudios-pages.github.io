@@ -70,6 +70,14 @@ section{padding:100px 0;border-top:1px solid #00000014}
 .stat{border:1px solid var(--line);padding:24px 22px;background:var(--soft);border-radius:6px}
 .stat b{display:block;color:var(--purple);font-size:20px;margin-bottom:8px;letter-spacing:-.3px}
 .stat span{font-size:12.5px;color:var(--muted);line-height:1.5}
+.about-row{display:grid;grid-template-columns:300px 1fr;gap:46px;align-items:center;margin-top:46px}
+.about-row .stats{margin-top:0}
+.reelv{width:100%;max-width:300px}
+.reelv-frame{position:relative;aspect-ratio:9/16;background:#0a0a0a;border-radius:8px;overflow:hidden;border:1px solid #0a0a0a}
+.reelv-frame video{display:block;width:100%;height:100%;object-fit:cover}
+.reel-cap{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-top:10px;flex-wrap:wrap}
+.reel-cap b{font-size:13px}
+.reel-cap small{font-size:10.5px;color:#666;letter-spacing:.6px;text-transform:uppercase}
 .process{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:14px}
 .step{border:1px solid var(--line);background:#fafafa;padding:20px;border-radius:6px}
 .step b{display:block;color:var(--purple);font-size:12px;letter-spacing:2px;margin-bottom:10px}
@@ -130,6 +138,9 @@ footer{padding:30px 0;color:#666;font-size:12px;border-top:1px solid #00000014}
 .reveal.visible{opacity:1;transform:none}
 
 @media(max-width:900px){
+ .about-row{grid-template-columns:1fr;gap:28px;justify-items:center}
+ .about-row .stats{width:100%}
+ .reelv{max-width:270px}
  .stats{grid-template-columns:repeat(2,1fr)}
  .process{grid-template-columns:repeat(2,1fr)}
  .services{grid-template-columns:repeat(2,1fr)}
@@ -191,11 +202,17 @@ footer{padding:30px 0;color:#666;font-size:12px;border-top:1px solid #00000014}
    <p class="section-desc">One person from the first sketch to the live link. Here is who you will be working with.</p>
   </div>
   <p class="about-copy reveal">I'm <strong>Juned</strong>, the person behind <strong>JD Studios</strong>. I have two years of design experience behind me, and now I design and build websites: the layout, the colour, the type, and the code that puts it online. I come from a graphic design background, so every page is drawn by someone who has spent years making posters and ads: the spacing, the hierarchy and the small details get the same attention as the big picture. You talk to me directly, from the first idea to the day your site goes live.</p>
-  <div class="stats reveal">
+  <div class="about-row reveal">
+   <div class="reelv">
+    <div class="reelv-frame"><video data-auto muted loop playsinline preload="metadata" poster="v/reel-about.jpg" aria-label="JD Studios showreel: kinetic typography about building websites"><source src="v/reel-about.mp4" type="video/mp4"></video><button class="snd" type="button" aria-pressed="false">Sound off</button></div>
+    <div class="reel-cap"><b>Showreel</b><small>9:16 · 20 sec</small></div>
+   </div>
+   <div class="stats">
    <div class="stat"><b>Design + code</b><span>One person, start to finish</span></div>
    <div class="stat"><b>2 years</b><span>Design experience</span></div>
    <div class="stat"><b>Fast pages</b><span>Light files, quick loads</span></div>
    <div class="stat"><b>WhatsApp</b><span>Quick replies, easy updates</span></div>
+  </div>
   </div>
   <div class="process reveal">
    <div class="step"><b>01 BRIEF</b><span>You tell me what your business does and what the site has to do.</span></div>

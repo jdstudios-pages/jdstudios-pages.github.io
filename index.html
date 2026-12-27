@@ -31,7 +31,7 @@ img{display:block;max-width:100%}
 /* header */
 header{position:fixed;top:0;left:0;right:0;z-index:10;background:#ffffffe6;backdrop-filter:blur(14px);border-bottom:1px solid #00000014}
 nav{height:74px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.brand{font-weight:800;letter-spacing:2px;font-size:19px}
+.brand{font-weight:800;letter-spacing:2px;font-size:19px;white-space:nowrap}
 nav .links{display:flex;gap:28px;color:#222;font-size:13px}
 nav .links a:hover{color:var(--purple)}
 .btn{display:inline-block;padding:13px 21px;border:1px solid var(--ink);border-radius:3px;color:#fff;background:var(--ink);font-weight:700;font-size:13px;transition:.22s;cursor:pointer}
@@ -146,7 +146,10 @@ footer{padding:30px 0;color:#666;font-size:12px;border-top:1px solid #00000014}
 }
 @media(max-width:760px){
  nav{height:64px}
- nav .links{gap:13px;font-size:11px}
+ .brand{font-size:15.5px;letter-spacing:1px}
+ nav .links{gap:11px;font-size:10.5px}
+ nav .links a:nth-child(1),nav .links a:nth-child(4){display:none}
+ .eyebrow{font-size:9.5px;letter-spacing:1.5px;padding:7px 12px}
  .nav-contact{display:none}
  .hero{min-height:92vh;padding:110px 0 60px}
  h1{letter-spacing:-4px}
